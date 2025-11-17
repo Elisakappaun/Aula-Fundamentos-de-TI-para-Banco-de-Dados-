@@ -1,0 +1,92 @@
+Atividade: Classifique as Operações SQL
+Agora que exploramos os subgrupos do SQL, vamos testar seu conhecimento! Para cada operação abaixo, identifique a qual categoria do SQL ela pertence (DDL, DML, DQL, DCL, TCL).
+1. "É necessário criar uma nova tabela para armazenar os dados de vendas."
+R : DDL
+2. "Quero modificar uma coluna da tabela clientes para aumentar o tamanho do campo."
+R: DML
+3. "Preciso consultar todos os produtos que estão com estoque abaixo de 10 unidades."
+DCL
+4. "O usuário Carlos deve receber permissão para atualizar registros na tabela pedidos."
+DCL
+5. "Insira um novo registro com as informações do cliente recém-cadastrado."
+DML
+6. "Altere o nome do produto com ID 15 para 'Notebook Gamer'."
+DML
+7. "Quero remover definitivamente a tabela antiga de logs do sistema."
+DML
+8. "Liste todos os alunos com média maior que 7."
+DQL
+9. "É preciso retirar a permissão de exclusão da tabela funcionários do usuário Maria."
+DCL
+10. "Desfaça todas as alterações feitas na transação atual."
+TCL
+11. "Confirme a transação para salvar todas as alterações realizadas."
+DQL
+12. "Crie uma coluna chamada data_criacao na tabela contas."
+DDL
+13. "Exclua todos os registros de produtos cujo preço é menor que 1 real."
+DQL
+14. "Recupere apenas o nome e o e-mail dos clientes cadastrados."
+DQL
+15. "Quero criar um ponto de restauração dentro da transação para voltar nele se necessário."
+DDL
+16. "Atualize o salário do funcionário João para 4500 reais."
+DML
+17. "O sistema precisa negar permissão de leitura da tabela pagamentos para usuários comuns."
+DCL
+18. "Elimine a coluna idade da tabela usuarios."
+DML
+19. "Busque quantos pedidos foram feitos no mês atual."
+DQL
+20. "Reverta todas as alterações feitas desde o último SAVEPOINT."
+TCL
+
+
+
+ATIVIDADE 02 
+
+Frases
+
+
+1. "Verifique quais produtos estão com o estoque zerado no momento."
+DQL ...
+2. "Crie uma tabela que se relacione com os clientes ativos e seus telefones."
+DQL / certo DDL
+3. "Crie um ponto de segurança aqui, antes de aplicar o lote de atualizações."
+TCL...
+4. "Aumente o limite de crédito de todos os clientes VIP em 15%."
+DCL / DML
+5. "Conte quantos pedidos foram feitos na última semana."
+DQL...
+6. "Altere o tipo de dado da coluna 'preço' para aceitar mais casas decimais."
+DML / DDL
+7. "Mostre o valor total de vendas por região, agrupando os resultados."
+DQL...
+8. "Salve permanentemente as alterações da transferência bancária."
+TCL...
+9. "Elimine a tabela 'logs_antigos’."
+DML/ DDL
+10. "Precisamos adicionar um índice na coluna 'CPF' para acelerar as buscas."
+DDL...
+11. "Tire a permissão de 'delete' do estagiário na tabela 'clientes'."
+DCL...
+12. "Delete da tabela todos os comentários que foram marcados como spam."
+DCL/ DML
+13. "Ops, deu erro! Reverta a transação até o último 'ponto de segurança' que criamos."
+TCL...
+14. "Liste todos os clientes que moram no estado do Rio de Janeiro."
+DQL...
+15. "Vamos remover a restrição de 'chave única' da tabela 'produtos'."
+DCL/ DDL
+16. "Conceda ao perfil 'auditoria' acesso de leitura em todo o banco de dados."
+DCL....
+17. "Cadastre estes 10 novos fornecedores no sistema."
+DDL/ DML
+
+18. "Os 5 funcionários com os salários mais baixos"
+DQL...
+19. "O usuário 'relatorios_financeiros' precisa de permissão para ler a tabela 'vendas'."
+DCL...
+20. "É preciso registrar a entrada de 50 unidades do produto 'X' no estoque."
+DML...
+
